@@ -1,0 +1,55 @@
+bluetooth.turnOnDialog.informative	Χωρίς Bluetooth, θα χρειαστεί να συνδέσετε το Hub σας με καλώδιο.
+bluetooth.turnOnDialog.message	Πρέπει να ενεργοποιηθεί το Bluetooth.
+bluetooth.turnOnDialog.ok	OK
+infoPlist.NSBluetoothAlwaysUsageDescription	Χρησιμοποιήστε το Bluetooth για να συνδεθείτε με το Hub σας.
+infoPlist.NSBluetoothPeripheralUsageDescription	Χρησιμοποιήστε το Bluetooth για να συνδεθείτε με το Hub σας.
+infoPlist.NSMicrophoneUsageDescription	Χρησιμοποιήστε το μικρόφωνο για να ηχογραφήσετε δικούς σας ήχους.
+menu.debug.forcereload	Αναγκαστική επαναφόρτωση
+menu.debug.launchvirtualhub	Εκκίνηση εικονικού Hub
+menu.debug.reload	Επαναφόρτωση
+menu.debug.title	Εντοπισμός σφαλμάτων
+menu.debug.toggledevtools	Εργαλεία προγραμματιστή
+menu.edit.copy	Αντιγραφή
+menu.edit.cut	Αποκοπή
+menu.edit.paste	Επικόλληση
+menu.edit.redo	Επανάληψη
+menu.edit.select_all	Επιλογή όλων
+menu.edit.title	Επεξεργασία
+menu.edit.undo	Αναίρεση
+menu.file.clear_recent	Καθαρισμός πρόσφατων
+menu.file.move_to	Μετακίνηση σε...
+menu.file.new_project	Νέο έργο
+menu.file.open	Άνοιγμα...
+menu.file.openDialog.title	Επιλέξτε αρχείο
+menu.file.open_file	Άνοιγμα αρχείου
+menu.file.open_recent	Άνοιγμα πρόσφατου
+menu.file.save_as	Αποθήκευση ως...
+menu.file.share	Κοινοποίηση...
+menu.file.title	Αρχείο
+menu.help.item	Βοήθεια εφαρμογής {{name}}…
+menu.help.title	Βοήθεια
+menu.mac_app.about	Σχετικά με {{name}}
+menu.mac_app.hide	Απόκρυψη
+menu.mac_app.hide_others	Απόκρυψη άλλων
+menu.mac_app.preferences	Προτιμήσεις
+menu.mac_app.quit	Έξοδος
+menu.mac_app.show_all	Εμφάνιση όλων
+menu.settings	Ρυθμίσεις
+menu.tray.launch_virtual_hub	Εκκίνηση εικονικού Hub
+menu.tray.open_in_browser	Άνοιγμα στο πρόγραμμα περιήγησης
+menu.tray.quit	Έξοδος
+menu.tray.version	Spike Link - {{version}}
+menu.update.available	Υπάρχει ενημέρωση
+menu.update.checking	Έλεγχος για ενημέρωση...
+menu.update.downloading	Λήψη ενημέρωσης...
+menu.update.idle	Έλεγχος για ενημέρωση...
+menu.update.restart	Επανεκκίνηση για ενημέρωση...
+menu.view.exit_fullscreen	Έξοδος από πλήρη οθόνη
+menu.view.fullscreen	Πλήρης οθόνη
+menu.view.reload	Ανανέωση
+menu.view.title	Προβολή
+menu.window.bring_all_to_front	Όλα σε πρώτο πλάνο
+menu.window.close	Κλείσιμο
+menu.window.minimize	Ελαχιστοποίηση
+menu.window.title	Παράθυρο
+menu.window.zoom	Ζουμ

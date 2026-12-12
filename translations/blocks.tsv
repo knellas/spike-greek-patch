@@ -1,0 +1,307 @@
+bargraphmonitor.changeValue	άλλαξε την τιμή της μπάρας [COLOR] κατά [VALUE]
+bargraphmonitor.clearData	καθάρισε το ραβδόγραμμα
+bargraphmonitor.getValue	τιμή της μπάρας [COLOR]
+bargraphmonitor.hide	κρύψε το ραβδόγραμμα
+bargraphmonitor.library_title	Ραβδόγραμμα
+bargraphmonitor.setValue	όρισε την τιμή της μπάρας [COLOR] σε [VALUE]
+bargraphmonitor.show	δείξε το ραβδόγραμμα [VALUE]
+control.stop	σταμάτησε [STOP_OPTION]
+control.stopOption.all	όλα
+control.stopOption.other	τα άλλα σενάρια
+control.stopOption.program	και τερμάτισε το πρόγραμμα
+control.stopOption.this	αυτό το σενάριο
+control.stopOtherStacks	σταμάτησε τα άλλα σενάρια
+displaymonitor.hideDisplay	κρύψε την οθόνη
+displaymonitor.images.amusementPark	Λούνα παρκ
+displaymonitor.images.beach	Παραλία
+displaymonitor.images.bookshelf	Βιβλιοθήκη
+displaymonitor.images.carnival	Καρναβάλι
+displaymonitor.images.cave	Σπηλιά
+displaymonitor.images.hauntedHouse	Στοιχειωμένο σπίτι
+displaymonitor.images.hubBlank	Hub κενό
+displaymonitor.images.hubHeart	Hub καρδιά
+displaymonitor.images.hubHeartSmall	Hub μικρή καρδιά
+displaymonitor.images.hubSmile	Hub χαμόγελο
+displaymonitor.images.moon	Φεγγάρι
+displaymonitor.images.ocean	Ωκεανός
+displaymonitor.images.park	Πάρκο
+displaymonitor.images.playground	Παιδική χαρά
+displaymonitor.images.polarBear	Πολική αρκούδα
+displaymonitor.images.robot1	Ρομπότ 1
+displaymonitor.images.robot2	Ρομπότ 2
+displaymonitor.images.robot3	Ρομπότ 3
+displaymonitor.images.robot4	Ρομπότ 4
+displaymonitor.images.robot5	Ρομπότ 5
+displaymonitor.library_title	Οθόνη
+displaymonitor.nextDisplay	επόμενη εικόνα
+displaymonitor.setImage	όρισε εικόνα σε [VALUE]
+displaymonitor.setImageForTime	όρισε εικόνα σε [VALUE] για [DURATION] δευτερόλεπτα
+displaymonitor.setMonitorFullscreen	δείξε την οθόνη [VALUE]
+displaymonitor.write	γράψε [TEXT]
+displaymonitor.writeForTime	γράψε [TEXT] για [DURATION] δευτερόλεπτα
+displaymonitor.writeTextArgumentValue	Γεια
+doodle.any	οποιοδήποτε
+doodle.display	οθόνη
+doodle.graph	ραβδόγραμμα
+doodle.lights	φως
+doodle.loudness	ένταση ήχου
+doodle.motor	κινητήρας
+doodle.random	τυχαίο
+doodle.repeat	επανάλαβε
+doodle.sound	ήχος
+doodle.wait	περίμενε
+events.buttons.events.pressed	πατηθεί
+events.buttons.events.released	αφεθεί
+events.buttons.left	αριστερό
+events.buttons.right	δεξί
+events.gestures.double_tapped	χτυπηθεί δύο φορές
+events.gestures.freefall	πέφτει
+events.gestures.shake	ταρακουνηθεί
+events.gestures.tapped	χτυπηθεί
+events.greaterThanOption.loudness	ένταση ήχου
+events.greaterThanOption.timer	χρονόμετρο
+events.orientations.back	πίσω πλευρά
+events.orientations.down	κάτω πλευρά
+events.orientations.front	μπροστινή πλευρά
+events.orientations.left	αριστερή πλευρά
+events.orientations.right	δεξιά πλευρά
+events.orientations.up	πάνω πλευρά
+events.whenButton	όταν το κουμπί [BUTTON] [EVENT]
+events.whenColor	[PORT] όταν το χρώμα είναι [OPTION]
+events.whenCondition	όταν [CONDITION]
+events.whenDistance	[PORT] όταν [COMPARATOR] [VALUE] [UNIT]
+events.whenGesture	όταν [EVENT]
+events.whenGreaterThan	όταν [OPTION] > [VALUE]
+events.whenNearOrFar	[PORT] όταν η απόσταση είναι [OPTION]
+events.whenOrientation	όταν η [VALUE] είναι προς τα πάνω
+events.whenPressed	[PORT] όταν [OPTION]
+events.whenProgramStarts	όταν ξεκινήσει το πρόγραμμα
+events.whenTilted	όταν γείρει [VALUE]
+events.whenTimer	όταν το χρονόμετρο > [VALUE]
+horizontalbargraphmonitor.library_title	Ραβδόγραμμα
+horizontaldisplaymonitor.library_title	Οθόνη
+horizontalmove.library_title	Κίνηση
+lights.center_button_light	όρισε το φως του κουμπιού λειτουργίας σε [COLOR]
+lights.display_matrix_rotate_direction	περιέστρεψε [DIRECTION]
+lights.led_image	άναψε [MATRIX]
+lights.led_image_for	άναψε [MATRIX] για [VALUE] δευτερόλεπτα
+lights.led_matrix	[PORT] άναψε [MATRIX]
+lights.led_matrix_brightness	[PORT] όρισε φωτεινότητα pixel σε [BRIGHTNESS] %
+lights.led_matrix_color	[PORT] όρισε το pixel [X], [Y] σε [COLOR] με [BRIGHTNESS] %
+lights.led_matrix_for	[PORT] άναψε [MATRIX] για [VALUE] δευτερόλεπτα
+lights.led_matrix_off	[PORT] σβήσε τα pixel
+lights.led_matrix_on	[PORT] όρισε το pixel [X], [Y] σε [BRIGHTNESS] %
+lights.led_matrix_rotate_direction	[PORT] περιέστρεψε [DIRECTION]
+lights.led_matrix_rotate_orientation	[PORT] όρισε προσανατολισμό σε [ORIENTATION]
+lights.led_matrix_text	[PORT] γράψε [TEXT]
+lights.led_off	σβήσε τα pixel
+lights.led_on	όρισε το pixel [X], [Y] σε [BRIGHTNESS] %
+lights.led_rotate_orientation	όρισε προσανατολισμό σε [ORIENTATION]
+lights.led_set_brightness	όρισε φωτεινότητα pixel σε [BRIGHTNESS] %
+lights.led_text	γράψε [TEXT]
+lights.orientation.left	αριστερά
+lights.orientation.right	δεξιά
+lights.orientation.upright	όρθιο
+lights.orientation.upside_down	ανάποδα
+linegraphmonitor.addToLineGraph	σημείωσε [VALUE] στη γραμμή [COLOR]
+linegraphmonitor.clearLineGraph	καθάρισε το γράφημα γραμμών
+linegraphmonitor.clearLineGraphColor	καθάρισε τη γραμμή [COLOR]
+linegraphmonitor.decimalSeperator	.
+linegraphmonitor.getValue	[VALUE] τιμή της γραμμής [COLOR]
+linegraphmonitor.hideLineGraph	κρύψε το γράφημα γραμμών
+linegraphmonitor.library_title	Γράφημα γραμμών
+linegraphmonitor.lineValueOptions.average	μέση
+linegraphmonitor.lineValueOptions.last	τελευταία
+linegraphmonitor.lineValueOptions.max	μέγιστη
+linegraphmonitor.lineValueOptions.min	ελάχιστη
+linegraphmonitor.resetTime	μηδένισε τον χρόνο του γραφήματος γραμμών
+linegraphmonitor.setMonitorFullscreen	δείξε το γράφημα γραμμών [VALUE]
+linegraphmonitor.timer	χρονόμετρο γραφήματος γραμμών
+moremotor.library_title	Περισσότεροι κινητήρες
+moremotor.motorDirection	[DIRECTION]
+moremotor.motorGoToRelativePosition	[PORT] πήγαινε στη σχετική θέση [POSITION] με [SPEED] % ταχύτητα
+moremotor.motorMoved	[PORT] διακόπηκε ο κινητήρας;
+moremotor.motorPosition	[PORT] σχετική θέση
+moremotor.motorPower	[PORT] ισχύς
+moremotor.motorSetAcceleration	[PORT] όρισε επιτάχυνση σε [TIME] δευτερόλεπτα
+moremotor.motorSetDeceleration	[PORT] όρισε επιβράδυνση σε [TIME] δευτερόλεπτα
+moremotor.motorSetStallDetection	[PORT] ανίχνευση μπλοκαρίσματος [ENABLED]
+moremotor.motorSetStopMethod	[PORT] όρισε κινητήρα σε [STOP] στη στάση
+moremotor.motorStartPower	[PORT] ξεκίνα κινητήρα με [POWER]% ισχύ
+moremotor.motorStartSpeed	[PORT] ξεκίνα κινητήρα με [SPEED]% ταχύτητα
+moremotor.motorTurnForSpeed	[PORT] γύρνα για [VALUE] [UNIT] με [SPEED]% ταχύτητα
+moremotor.setDegreeCounted	[PORT] όρισε τις μετρημένες μοίρες σε [VALUE]
+moremotor.setRelativePosition	[PORT] όρισε σχετική θέση σε [VALUE]
+moremotor.stallDetection.off	ανενεργή
+moremotor.stallDetection.on	ενεργή
+moremotor.stopMethod.brake	φρένο
+moremotor.stopMethod.float	ελεύθερο
+moremotor.stopMethod.hold	κράτημα θέσης
+moremove.library_title	Περισσότερη κίνηση
+moresensors.acceleration	επιτάχυνση [AXIS]
+moresensors.angularVelocity	γωνιακή ταχύτητα [AXIS]
+moresensors.axis.x	x
+moresensors.axis.y	y
+moresensors.axis.z	z
+moresensors.color	[PORT] αριθμός χρώματος
+moresensors.colorRaw.blue	μπλε
+moresensors.colorRaw.green	πράσινο
+moresensors.colorRaw.red	κόκκινο
+moresensors.library_title	Περισσότεροι αισθητήρες
+moresensors.orientation	προσανατολισμός
+moresensors.rawcolor	[PORT] ακατέργαστο [COLOR]
+motor.acceleration.balanced	ισορροπημένη
+motor.acceleration.default	προεπιλογή
+motor.acceleration.fast	γρήγορη
+motor.acceleration.medium	μέτρια
+motor.acceleration.slow	αργή
+motor.acceleration.smooth	ομαλή
+motor.acceleration.veryFast	πολύ γρήγορη
+motor.acceleration.verySlow	πολύ αργή
+motor.direction.clockwise	δεξιόστροφα
+motor.direction.counterClockwise	αριστερόστροφα
+motor.direction.shortest	συντομότερη διαδρομή
+motor.motorAbsolutePosition	[PORT] θέση
+motor.motorGoDirectionToPosition	[PORT] πήγαινε [DIRECTION] στη θέση [POSITION]
+motor.motorSetAcceleration	[PORT] όρισε επιτάχυνση σε [ACCELERATION]
+motor.motorSetSpeed	[PORT] όρισε ταχύτητα σε [SPEED] %
+motor.motorSpeed	[PORT] ταχύτητα
+motor.motorStartClockwise	[PORT] ξεκίνα κινητήρα [DIRECTION]
+motor.motorStartCounterclockwise	[PORT] ξεκίνα κινητήρα [DIRECTION]
+motor.motorStop	[PORT] σταμάτα κινητήρα
+motor.motorTurnForClockwise	[PORT] γύρνα [DIRECTION] για [VALUE] [UNIT]
+motor.motorTurnForCounterclockwise	[PORT] γύρνα [DIRECTION] για [VALUE] [UNIT]
+motor.ports.all	Όλες
+move.didMovement	Διακόπηκε η κίνηση;
+move.moveCommand.backward	πίσω
+move.moveCommand.forward	μπροστά
+move.moveCommand.text	κινήσου [DIRECTION] για [VALUE] [UNIT]
+move.moveDirection.left	αριστερά
+move.moveDirection.right	δεξιά
+move.moveDirection.straight	ευθεία
+move.moveDistanceAtSpeed	κινήσου για [DISTANCE] [UNIT] με [LEFT][RIGHT] % ταχύτητα
+move.movementSetAcceleration	όρισε επιτάχυνση κίνησης σε [ACCELERATION]
+move.rotateCommand	στρίψε [VALUE]°
+move.setAccelerationCommand	όρισε επιτάχυνση σε [VALUE] δευτερόλεπτα
+move.setDecelerationCommand	όρισε επιβράδυνση σε [VALUE] δευτερόλεπτα
+move.setMaxPower	όρισε μέγιστη ισχύ [VALUE]%
+move.setMovementPair	όρισε κινητήρες κίνησης σε [PAIR]
+move.setMovementSpeed	όρισε ταχύτητα κίνησης σε [SPEED]%
+move.setMovementStopMethod	όρισε κινητήρες κίνησης σε [STOP] στη στάση
+move.setMovementUnitToDistance	όρισε 1 περιστροφή κινητήρα σε [DISTANCE] [UNIT] διαδρομή
+move.startDualPower	ξεκίνα κίνηση με [LEFT] [RIGHT] % ισχύ
+move.startDualSpeed	ξεκίνα κίνηση με [LEFT] [RIGHT] % ταχύτητα
+move.startMoveCommand	ξεκίνα κίνηση [DIRECTION]
+move.startSteer	ξεκίνα κίνηση [STEERING]
+move.startSteerAtPower	ξεκίνα κίνηση [STEERING] με [POWER] % ισχύ
+move.startSteerAtSpeed	ξεκίνα κίνηση [STEERING] με [SPEED] % ταχύτητα
+move.steer	κινήσου [STEERING] για [VALUE] [UNIT]
+move.steerDistanceAtSpeed	κινήσου [STEERING] για [DISTANCE] [UNIT] με [SPEED] % ταχύτητα
+move.stopMoving	σταμάτα την κίνηση
+move.unit.cm	εκ.
+move.unit.degrees	μοίρες
+move.unit.inches	ίν.
+move.unit.rotations	περιστροφές
+move.unit.seconds	δευτερόλεπτα
+operator.isInBetween	είναι το [VALUE] ανάμεσα σε [LOW] και [HIGH];
+sensors.buttonispressed	είναι το κουμπί [BUTTON] [EVENT];
+sensors.color	[PORT] χρώμα
+sensors.colorOptions.azure	γαλάζιο
+sensors.colorOptions.black	μαύρο
+sensors.colorOptions.blue	μπλε
+sensors.colorOptions.changed	άλλαξε
+sensors.colorOptions.green	πράσινο
+sensors.colorOptions.no_color	χωρίς χρώμα
+sensors.colorOptions.red	κόκκινο
+sensors.colorOptions.violet	βιολετί
+sensors.colorOptions.white	λευκό
+sensors.colorOptions.yellow	κίτρινο
+sensors.colorValue	[COLOR]
+sensors.colors.azure	γαλάζιο
+sensors.colors.black	μαύρο
+sensors.colors.blue	μπλε
+sensors.colors.green	πράσινο
+sensors.colors.no_color	χωρίς χρώμα
+sensors.colors.red	κόκκινο
+sensors.colors.violet	βιολετί
+sensors.colors.white	λευκό
+sensors.colors.yellow	κίτρινο
+sensors.distance	[PORT] απόσταση σε [UNIT]
+sensors.distanceComparator.closerThan	πιο κοντά από
+sensors.distanceComparator.exactlyAt	ακριβώς στα
+sensors.distanceComparator.fartherThan	πιο μακριά από
+sensors.distancevalues.changed	άλλαξε
+sensors.distancevalues.far	μακριά (> 20 εκ.)
+sensors.distancevalues.near	κοντά (< 20 εκ.)
+sensors.extension_name	Αισθητήρες
+sensors.force	[PORT] πίεση σε [UNIT]
+sensors.forceevents.bumped	χτυπηθεί
+sensors.forceevents.changed	αλλάξει η πίεση
+sensors.forceevents.hard_pressed	πατηθεί δυνατά (> 5N)
+sensors.forceevents.pressed	πατηθεί (> 0N)
+sensors.forceevents.released	αφεθεί (=0 N)
+sensors.isDistance	[PORT] είναι [COMPARATOR] [VALUE] [UNIT];
+sensors.isMotion	έγινε [MOTION];
+sensors.isPressed	[PORT] είναι [OPTION];
+sensors.isReflectivity	[PORT] ανάκλαση [COMPARATOR] [VALUE]% ;
+sensors.iscolor	[PORT] είναι το χρώμα [VALUE];
+sensors.isorientation	είναι η [ORIENTATION] προς τα πάνω;
+sensors.istilted	Έχει γείρει [VALUE];
+sensors.loudness	ένταση ήχου
+sensors.motion	χειρονομία
+sensors.orientation	προσανατολισμός
+sensors.orientationAxis.pitch	πρόνευση (pitch)
+sensors.orientationAxis.roll	κύλιση (roll)
+sensors.orientationAxis.text	γωνία [AXIS]
+sensors.orientationAxis.yaw	εκτροπή (yaw)
+sensors.port	[PORT]
+sensors.pressureevents.changed	άλλαξε η πίεση
+sensors.pressureevents.hard_pressed	πατημένο δυνατά
+sensors.pressureevents.pressed	πατημένο
+sensors.pressureevents.released	ελεύθερο
+sensors.reflectivity	[PORT] ανακλώμενο φως
+sensors.resetTimer	μηδένισε το χρονόμετρο
+sensors.resetyaw	όρισε τη γωνία εκτροπής (yaw) σε 0
+sensors.setOrientation	όρισε τον άξονα εκτροπής (yaw) σε [UP]
+sensors.timer	χρονόμετρο
+sensors.ultrasonicLightUp	[PORT] άναψε [VALUE]
+shared.sound-block.menu.delete	Διαγραφή ήχου
+shared.sound-block.menu.edit	Επεξεργασία ήχου
+shared.viewModeOptions.fullscreen	Πλήρης οθόνη
+shared.viewModeOptions.window	σε παράθυρο
+sound.action.add	προσθήκη ήχου…
+sound.action.edit	επεξεργασία ήχων…
+sound.action.record	ηχογράφηση…
+sound.beep	ξεκίνα να παίζεις μπιπ [NOTE]
+sound.beepForTime	παίξε μπιπ [NOTE] για [DURATION] δευτερόλεπτα
+sound.changeSpeedBy	άλλαξε την ταχύτητα των ήχων κατά [CHANGE]
+sound.changeVolumeBy	άλλαξε ένταση κατά [CHANGE]
+sound.playSound	ξεκίνα τον ήχο [SOUND]
+sound.playSoundUntilDone	παίξε τον ήχο [SOUND] μέχρι τέλους
+sound.setSpeedTo	όρισε την ταχύτητα των ήχων σε [SPEED] %
+sound.setVolumeTo	όρισε ένταση σε [VOLUME] %
+sound.soundSpeed	ταχύτητα
+sound.soundVolume	ένταση
+sound.stopSound	σταμάτησε όλους τους ήχους
+weather.changeTime	άλλαξε την πρόγνωση κατά [HOURS] ώρες
+weather.condition.cloudy	συννεφιά
+weather.condition.foggy	ομίχλη
+weather.condition.partlyCloudy	λίγα σύννεφα
+weather.condition.raining	βροχή
+weather.condition.snowing	χιόνι
+weather.condition.sunny	λιακάδα
+weather.extension_name	Καιρός
+weather.forecastTo.daysAway	μέρες μετά
+weather.forecastTo.tomorrow	αύριο
+weather.isCondition	έχει [CONDITION];
+weather.library_title	Διαχείριση καιρού
+weather.location	τοποθεσία
+weather.precipitation	υετός σε [UNIT]
+weather.pressure	ατμοσφαιρική πίεση σε hPa
+weather.resetTimeOffset	όρισε την πρόγνωση στο τώρα
+weather.setForecast	όρισε την πρόγνωση σε [DAYSAWAY] στις [HOUR]:00
+weather.setLocation	όρισε τοποθεσία σε [LOCATION]
+weather.temperature	θερμοκρασία σε [UNIT]
+weather.timeOffset	ώρα πρόγνωσης
+weather.windDirection	κατεύθυνση ανέμου
+weather.windSpeed	ταχύτητα ανέμου σε [UNIT]

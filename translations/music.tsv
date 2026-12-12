@@ -1,0 +1,49 @@
+music.categoryName	Μουσική
+music.changeTempo	άλλαξε τέμπο κατά [TEMPO]
+music.drumBass	(2) Μπάσο τύμπανο
+music.drumBongo	(13) Μπόνγκο
+music.drumCabasa	(15) Καμπάσα
+music.drumClaves	(9) Κλάβες
+music.drumClosedHiHat	(6) Κλειστό χάι-χατ
+music.drumConga	(14) Κόνγκα
+music.drumCowbell	(11) Κουδούνα
+music.drumCrashCymbal	(4) Κύμβαλο crash
+music.drumCuica	(18) Κουίκα
+music.drumGuiro	(16) Γκουίρο
+music.drumHandClap	(8) Παλαμάκια
+music.drumOpenHiHat	(5) Ανοιχτό χάι-χατ
+music.drumSideStick	(3) Χτύπημα στο πλάι
+music.drumSnare	(1) Ταμπούρο
+music.drumTambourine	(7) Ντέφι
+music.drumTriangle	(12) Τρίγωνο
+music.drumVibraslap	(17) Βιμπρασλάπ
+music.drumWoodBlock	(10) Ξύλινο μπλοκ
+music.getTempo	τέμπο
+music.instrumentBass	(6) Μπάσο
+music.instrumentBassoon	(14) Φαγκότο
+music.instrumentCello	(8) Τσέλο
+music.instrumentChoir	(15) Χορωδία
+music.instrumentClarinet	(10) Κλαρίνο
+music.instrumentElectricGuitar	(5) Ηλεκτρική κιθάρα
+music.instrumentElectricPiano	(2) Ηλεκτρικό πιάνο
+music.instrumentFlute	(12) Φλάουτο
+music.instrumentGuitar	(4) Κιθάρα
+music.instrumentMarimba	(19) Μαρίμπα
+music.instrumentMusicBox	(17) Μουσικό κουτί
+music.instrumentOrgan	(3) Εκκλησιαστικό όργανο
+music.instrumentPiano	(1) Πιάνο
+music.instrumentPizzicato	(7) Πιτσικάτο
+music.instrumentSaxophone	(11) Σαξόφωνο
+music.instrumentSteelDrum	(18) Steel drum
+music.instrumentSynthLead	(20) Συνθεσάιζερ lead
+music.instrumentSynthPad	(21) Συνθεσάιζερ pad
+music.instrumentTrombone	(9) Τρομπόνι
+music.instrumentVibraphone	(16) Βιμπράφωνο
+music.instrumentWoodenFlute	(13) Ξύλινο φλάουτο
+music.midiPlayDrumForBeats	παίξε τύμπανο [DRUM] για [BEATS] χτύπους
+music.midiSetInstrument	όρισε όργανο σε [INSTRUMENT]
+music.playDrumForBeats	παίξε τύμπανο [DRUM] για [BEATS] χτύπους
+music.playNoteForBeats	παίξε νότα [NOTE] για [BEATS] χτύπους
+music.restForBeats	παύση για [BEATS] χτύπους
+music.setInstrument	όρισε όργανο σε [INSTRUMENT]
+music.setTempo	όρισε τέμπο σε [TEMPO]

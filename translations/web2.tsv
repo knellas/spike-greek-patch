@@ -1,0 +1,244 @@
+hardware.position.angle	Γωνία κλίσης
+hardware.position.gyro	Ρυθμός γυροσκοπίου
+hardware.position.orientation	Προσανατολισμός
+hardware.position.x	X
+hardware.position.y	Y
+hardware.position.z	Z
+hardware.sensors.names.boostVision.0	Χρώμα
+hardware.sensors.names.color.0	Χρώμα
+hardware.sensors.names.color.1	Ανάκλαση
+hardware.sensors.names.color.2	Κόκκινο
+hardware.sensors.names.color.3	Πράσινο
+hardware.sensors.names.color.4	Μπλε
+hardware.sensors.names.distance.0	Απόσταση (εκ.)
+hardware.sensors.names.distance.1	Απόσταση (ίντσες)
+hardware.sensors.names.distance.2	Απόσταση (ποσοστό)
+hardware.sensors.names.force.0	Δύναμη
+hardware.sensors.names.force.1	Πατημένο
+hardware.sensors.names.force.4	Δύναμη (ακατέργαστη)
+hardware.sensors.names.motor.0	Ισχύς
+hardware.sensors.names.motor.1	Ταχύτητα
+hardware.sensors.names.motor.2	Σχετική θέση
+hardware.sensors.names.motor.3	Θέση
+hardware.sensors.names.unknown.-1	Άγνωστο
+hardware.tabs.data	Δεδομένα
+hardware.tabs.hardwarePage	Πίνακας ελέγχου
+hardware.tabs.manageFiles	Διαχείριση προγραμμάτων
+hardware.unit.61.2	κόκκινο
+hardware.unit.61.3	πράσινο
+hardware.unit.61.4	μπλε
+hardware.unit.62.0	εκ.
+hardware.unit.62.1	ίν.
+help.navigationLabel	Πλοήγηση βοήθειας
+help.onlinesupport	Τεχνική υποστήριξη online
+help.rightClickMenu	Βοήθεια
+host-popup.message	Ανοίξτε την εφαρμογή SPIKE και ανανεώστε τη σελίδα του προγράμματος περιήγησης
+host-popup.title	Η εφαρμογή SPIKE δεν εκτελείται
+hubOS-update.atlantis.disclaimer.headline	Διαβάστε αυτό πριν κάνετε την ενημέρωση!
+hubOS-update.atlantis.disclaimer.text1	Πρόκειται να εγκαταστήσετε μια έκδοση beta του Hub OS. Η έκδοση αυτή βελτιώνει τη σύνδεση Bluetooth και την απόδοση των κινητήρων. Ωστόσο, δεν περιλαμβάνει όλες τις προηγούμενες λειτουργίες.
+hubOS-update.atlantis.disclaimer.text2	Το SPIKE App 3 δεν είναι συμβατό με το SPIKE App 2.
+hubOS-update.atlantis.disclaimer.text3	Αν κάνετε την ενημέρωση και θέλετε να ξαναχρησιμοποιήσετε το SPIKE App 2, θα πρέπει να υποβαθμίσετε το Hub OS.
+hubOS-update.atlantis.headline	Υπάρχει νέα ενημέρωση του Hub OS.
+hubOS-update.atlantis.headline2	Ίσως χρειάζεται να ενημερώσετε το Hub OS
+hubOS-update.atlantis.skip	Έχει ήδη ενημερωθεί
+hubOS-update.atlantis.text	Τι χρώμα έχει το κουμπί λειτουργίας σας;
+hubOS-update.atlantis.update	Ενημέρωση τώρα
+hubOS-update.atlantis.version	Έκδοση Hub OS
+hubOS-update.atlantis.whiteBlue	Λευκό ή μπλε
+hubOS-update.essentialToAtlantis.text	Τι χρώμα έχει το φως;
+hubOS-update.pt-atlantis.disclaimer.ctaDontUpdate	Να μη γίνει ενημέρωση
+hubOS-update.pt-atlantis.disclaimer.ctaUpdate	Ενημέρωση Hub OS
+hubOS-update.pt-atlantis.disclaimer.text1	Το Hub OS πρέπει να ενημερωθεί για να λειτουργεί με το SPIKE App 3. Θέλετε να ενημερώσετε το Hub OS τώρα;
+hubOS-update.pt-atlantis.disclaimer.text2	Η ενημέρωση θα διαγράψει όσα προγράμματα είναι αποθηκευμένα στο Hub. Το ενημερωμένο Hub δεν θα λειτουργεί με προηγούμενες εκδόσεις της εφαρμογής SPIKE.
+hubOS-update.pt-atlantis.disclaimer.text3	Για να συνδέσετε ένα ενημερωμένο Hub στην εφαρμογή SPIKE Legacy, πρέπει πρώτα να το υποβαθμίσετε. Το εργαλείο υποβάθμισης του Hub υπάρχει μόνο σε macOS και ChromeOS.
+hubselector.essential	Essential
+hubselector.prime	Prime
+hubselector.spike	Spike
+hubselector.title	Επιλέξτε το Hub σας
+intro-page.footer.prepare	Μετάβαση στο υλικό προετοιμασίας για εκπαιδευτικούς.
+intro-page.footer.slide-1	Βεβαιωθείτε ότι έχετε όλα όσα χρειάζεστε για να αξιοποιήσετε στο έπακρο το SPIKE™ Prime.
+intro-page.footer.slide-2	Φτιάξτε την κατασκευή σας με το SPIKE™ Prime και συνδέστε τη με την έξυπνη συσκευή σας.
+intro-page.footer.slide-3	Ενώστε μπλοκ προγραμματισμού για να φτιάξετε το πρόγραμμά σας.
+intro-page.footer.slide-4	Τρέξτε το πρόγραμμά σας για να δείτε αν η κατασκευή σας με το SPIKE™ Prime λειτουργεί όπως θέλατε.
+intro-page.footer.start	Ξεκινήστε με το SPIKE™ Prime.
+intro-page.gecko.footer.slide-1	Βεβαιωθείτε ότι έχετε όλα όσα χρειάζεστε για να αξιοποιήσετε στο έπακρο το SPIKE™ Essential.
+intro-page.gecko.footer.slide-2	Φτιάξτε την κατασκευή σας με το SPIKE™ Essential και συνδέστε τη με την έξυπνη συσκευή σας.
+intro-page.gecko.footer.slide-4	Τρέξτε το πρόγραμμά σας για να δείτε αν η κατασκευή σας με το SPIKE™ Essential λειτουργεί όπως θέλατε.
+intro-page.gecko.footer.start	Ξεκινήστε με το SPIKE™ Essential.
+intro-page.gecko.header.slide-1	Καλώς ήρθατε στο \n SPIKE™ Essential
+intro-page.header.slide-1	Καλώς ήρθατε στο \n SPIKE™ Prime
+intro-page.header.slide-2	Κατασκευή
+intro-page.header.slide-3	Προγραμματισμός
+intro-page.header.slide-4	Μάθηση
+intro-page.header.slide-5	Ας ξεκινήσουμε!
+intro-page.prepare	ΠΡΟΕΤΟΙΜΑΣΙΑ
+intro-page.skip-intro	ΠΑΡΑΛΕΙΨΗ
+intro-page.start	ΕΝΑΡΞΗ
+killSwitchWarning.title	Περιμένετε...
+level	Αρχάριο
+lobby.disclaimer	Τα LEGO, το λογότυπο LEGO, η Μινιφιγούρα και το λογότυπο SPIKE είναι εμπορικά σήματα ή/και πνευματική ιδιοκτησία του LEGO Group. ©2020 - 2023 The LEGO Group. Με την επιφύλαξη παντός δικαιώματος.
+lobby.essential.banner.description	Μάθετε να χρησιμοποιείτε το SPIKE Essential με 5 εύκολες εισαγωγικές δραστηριότητες.
+lobby.essential.banner.link.title	Έναρξη
+lobby.essential.banner.title	Ξεκινήστε με το SPIKE™ Essential
+lobby.essential.cards.instructions.description	Πλήρης βιβλιοθήκη με οδηγίες κατασκευής για τα μοντέλα του SPIKE Essential.
+lobby.essential.cards.instructions.title	Οδηγίες κατασκευής
+lobby.essential.cards.unitplans.description	Οι ενότητες του SPIKE Essential, με διασκεδαστικά και ενδιαφέροντα μαθήματα STEAM για μαθητές δημοτικού.
+lobby.essential.cards.unitplans.title	Ενότητες
+lobby.prime.banner.description	Μάθετε να χρησιμοποιείτε το SPIKE Prime σε 6 εύκολα βήματα!
+lobby.prime.banner.link.title	Έναρξη
+lobby.prime.banner.title	Ξεκινήστε με το SPIKE™ Prime
+lobby.prime.cards.instructions.description	Βιβλιοθήκη με οδηγίες κατασκευής για όλα τα μοντέλα του SPIKE Prime.
+lobby.prime.cards.instructions.title	Οδηγίες κατασκευής
+lobby.prime.cards.unitplans.description	Όλα τα μαθήματα του SPIKE Prime, οργανωμένα σε θεματικές ενότητες που εμπλέκουν ενεργά τους μαθητές γυμνασίου στη μάθηση STEAM.
+lobby.prime.cards.unitplans.title	Ενότητες
+lobby.projects.created	Δημιουργία
+lobby.projects.delete	Διαγραφή
+lobby.projects.modified	Τροποποίηση
+lobby.projects.name	Όνομα
+lobby.projects.new_project	Νέο έργο
+lobby.projects.show_all	Εμφάνιση όλων
+lobby.projects.size	Μέγεθος
+lobby.projects.title	Πρόσφατα έργα
+migrateProject.spike2.python	Αυτό το έργο φτιάχτηκε με το SPIKE App 2. Για να το τρέξετε, πρέπει να ενημερώσετε τον κώδικα ώστε να χρησιμοποιεί τις νέες μονάδες Python.
+monitors.copy	Αντιγραφή
+monitors.export	Εξαγωγή
+monitors.import	Εισαγωγή
+monitors.labels.list	Λίστα: {{listName}}
+monitors.labels.missing	Λείπει ετικέτα: {{opcode}}
+monitors.labels.sensing_timer	χρονόμετρο
+monitors.labels.sound_volume	ένταση
+monitors.labels.var	Μεταβλητή: {{varName}}
+monitors.no_monitors	Δεν έχουν προστεθεί οθόνες παρακολούθησης.
+monitors.remove_all	Αφαίρεση όλων
+navigation.content_management	Διαχείριση περιεχομένου
+navigation.hardware	Υλικό
+navigation.help	Βοήθεια
+navigation.home	Αρχική
+navigation.models	Κατασκευή
+navigation.my_projects	Τα έργα μου
+navigation.scratch	Scratch
+navigation.settings	Ρυθμίσεις
+navigation.start	Έναρξη
+navigation.units	Ενότητες
+new-connection.long	Πατήστε το κουμπί και το Hub σας θα επισημανθεί στη λίστα με τα διαθέσιμα Hub
+new-connection.press	Πατήστε το κουμπί στο Hub
+new-connection.tiptext	Συμβουλή για να αναγνωρίσετε το Hub σας
+openProject.spike2.python	Αυτό το έργο φτιάχτηκε με το SPIKE App 2. Δυστυχώς δεν μπορεί να ανοίξει στο SPIKE App 3.
+openProject.spike2.wordblocks	Αυτό το έργο φτιάχτηκε με το SPIKE App 2. Ίσως λειτουργεί λίγο διαφορετικά στο SPIKE App 3.
+productSelection.gotIt	Κατάλαβα
+productselector.essential	Essential
+productselector.prime	Prime
+productselector.spike	Spike
+productselector.title	Επιλέξτε τη\n λύση SPIKE™ σας
+projects.cancel	Άκυρο
+projects.delete	Διαγραφή
+projects.deleteAll	Διαγραφή όλων
+projects.deselectAll	Αποεπιλογή όλων
+projects.duplicate	Αντίγραφο
+projects.menu.export	Εξαγωγή
+projects.menu.move	Μετακίνηση σε...
+projects.menu.rename	Μετονομασία έργου...
+projects.menu.saveAs	Αποθήκευση ως...
+projects.modal.deleteAllDialog.text	Θέλετε σίγουρα να διαγράψετε όλα τα έργα σας;
+projects.modal.deleteAllDialog.title	Προσοχή!
+projects.modal.deleteDialog.textPluralis	Θέλετε σίγουρα να διαγράψετε όλα τα επιλεγμένα έργα;
+projects.modal.deleteDialog.textSingular	Θέλετε σίγουρα να διαγράψετε το επιλεγμένο έργο;
+projects.modal.invalidProjectFile.button	ΑΠΟΡΡΙΨΗ
+projects.modal.invalidProjectFile.text	Δεν ήταν δυνατό το άνοιγμα του έργου
+projects.modal.invalidProjectFile.title	Προσοχή!
+projects.modal.newProjectDialog.button	Δημιουργία
+projects.modal.newProjectDialog.title	Νέο έργο
+projects.modal.renameDialog.title	Όνομα έργου
+projects.rename	Μετονομασία
+projects.save	Αποθήκευση
+projects.search	Αναζήτηση
+projects.selectAll	Επιλογή όλων
+projects.share	Κοινοποίηση
+projects.title	Τα έργα μου
+projects.types.icon	Μπλοκ εικονιδίων
+projects.types.python	Python
+projects.types.vertical	Μπλοκ λέξεων
+promt.body.allowBluetooth	Επιτρέψτε στην εφαρμογή SPIKE να χρησιμοποιεί το Bluetooth από τις Ρυθμίσεις της συσκευής σας. Το Bluetooth χρειάζεται για τη σύνδεση με το Hub.
+promt.body.allowMicrophone	Επιτρέψτε στην εφαρμογή SPIKE να χρησιμοποιεί το μικρόφωνο από τις Ρυθμίσεις της συσκευής σας. Το μικρόφωνο χρειάζεται για τα μπλοκ έντασης ήχου και την ηχογράφηση.
+promt.body.openingProjectMissingUnit	Το έργο που προσπαθείτε να ανοίξετε ανήκει σε ένα Μάθημα. \nΚατεβάστε την Ενότητα που περιέχει το μάθημα πριν ανοίξετε το έργο.
+promt.header.allowBluetooth	Η εφαρμογή SPIKE™ ζητά να χρησιμοποιήσει το Bluetooth
+promt.header.allowMicrophone	Η εφαρμογή SPIKE™ ζητά να χρησιμοποιήσει το μικρόφωνο
+promt.header.openingProjectMissingUnit	Αυτό το έργο ανήκει σε ένα Μάθημα
+python.clearconsole	Καθαρισμός κονσόλας
+python.codesnippet	Απόσπασμα κώδικα
+python.console	Κονσόλα
+python.copiedclipboard	Αντιγράφηκε στο πρόχειρο
+python.copy	Αντιγραφή
+python.copypaste	Αντιγραφή/Επικόλληση
+python.find	Εύρεση
+python.findreplace	Εύρεση και αντικατάσταση
+python.knowledgebase	Βάση γνώσεων
+python.paste	Επικόλληση
+python.pythoneditor	Επεξεργαστής Python
+python.replace	Αντικατάσταση
+python.search	Αναζήτηση
+scienceUnit.add-image	Προσθήκη εικόνας
+scienceUnit.average	Μέσος όρος
+scienceUnit.avg	Μ.Ο.
+scienceUnit.color1	βιολετί
+scienceUnit.color2	μπλε
+scienceUnit.color3	γαλάζιο
+scienceUnit.color4	πράσινο
+scienceUnit.color5	κίτρινο
+scienceUnit.color6	κόκκινο
+scienceUnit.combinedview	Συνδυαστική προβολή
+scienceUnit.copy	Αντιγραφή
+scienceUnit.created	Δημιουργία
+scienceUnit.data	Δεδομένα
+scienceUnit.delete	Διαγραφή
+scienceUnit.deselectAll	Αποεπιλογή όλων
+scienceUnit.export	Εξαγωγή
+scienceUnit.hub	Hub
+scienceUnit.import	Εισαγωγή
+scienceUnit.importfromhub	Εισαγωγή από το Hub
+scienceUnit.importsource	Επιλέξτε πηγή εισαγωγής
+scienceUnit.line	Γραμμή
+scienceUnit.lineandscatter	Γραμμή και διασπορά
+scienceUnit.linegraph	Γράφημα γραμμών
+scienceUnit.max	Μέγ.
+scienceUnit.maximum	Μέγιστο
+scienceUnit.min	Ελάχ.
+scienceUnit.minimum	Ελάχιστο
+scienceUnit.modified	Τροποποίηση
+scienceUnit.mydevice	Η συσκευή μου
+scienceUnit.name	Όνομα
+scienceUnit.now	Τώρα
+scienceUnit.openFullscreenGraph	Άνοιγμα γραφήματος σε πλήρη οθόνη
+scienceUnit.resetzoom	Επαναφορά ζουμ
+scienceUnit.scatter	Διασπορά
+scienceUnit.selectall	Επιλογή όλων
+scienceUnit.size	Μέγεθος
+scienceUnit.splitview	Διαιρεμένη προβολή
+scienceUnit.table	Πίνακας
+scienceUnit.time	Χρόνος
+scienceUnit.toggleMultipleYAxes	Εναλλαγή πολλαπλών αξόνων y
+scienceUnit.type	Τύπος
+scienceUnit.x-axis	Άξονας X
+scienceUnit.zoomin	Μεγέθυνση
+scienceUnit.zoomout	Σμίκρυνση
+scratch.connect	σύνδεση
+scratch.connectHighlight	Πατήστε για σύνδεση με το Hub σας
+scratch.empty.lobbySubHeader	Εξερευνήστε το εκπαιδευτικό υλικό
+scratch.empty.newHeader	Νέο έργο
+scratch.empty.newSubHeader	Δημιουργήστε νέο καμβά προγραμματισμού
+scratch.executionModePicker.download	Αποστολή στο Hub
+scratch.executionModePicker.streaming	Ζωντανή εκτέλεση
+scratch.footer.openExecutionMode	Άνοιγμα τρόπου εκτέλεσης
+scratch.footer.openSlotPicker	Άνοιγμα επιλογής θέσης αποστολής
+scratch.footer.play	Εκτέλεση προγράμματος
+scratch.footer.redo	Επανάληψη ενέργειας
+scratch.footer.stop	Διακοπή προγράμματος
+scratch.footer.undo	Αναίρεση ενέργειας
+scratch.footer.zoomIn	Μεγέθυνση προγράμματος
+scratch.footer.zoomOut	Σμίκρυνση προγράμματος
+scratch.footer.zoomToFit	Προσαρμογή προγράμματος στην οθόνη
+scratch.header.modal.cancel	Άκυρο
+scratch.header.modal.save	Αποθήκευση
+scratch.header.modal.title	Όνομα έργου
+scratch.myblocks.modal.cancel	Άκυρο
+scratch.myblocks.modal.noScreenUpdate	Εκτέλεση χωρίς ανανέωση οθόνης

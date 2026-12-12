@@ -1,0 +1,257 @@
+scratch.myblocks.modal.options.addInput	Προσθήκη εισόδου
+scratch.myblocks.modal.options.addLabel	Προσθήκη ετικέτας
+scratch.myblocks.modal.options.boolean	λογική τιμή
+scratch.myblocks.modal.options.limitReached	Φτάσατε τον μέγιστο επιτρεπόμενο αριθμό εισόδων.
+scratch.myblocks.modal.options.textNumber	αριθμός ή κείμενο
+scratch.myblocks.modal.save	Αποθήκευση
+scratch.myblocks.modal.title	Δημιουργία μπλοκ
+scratch.notifications.downloadMode	Το Hub είναι σε λειτουργία Αποστολής
+scratch.notifications.streamingMode	Το Hub είναι σε Ζωντανή εκτέλεση
+scratch.program.default	Έργο
+scratch.slotPicker.title	Αποστολή στη θέση
+scratch.toolbox.all	Όλα τα προϊόντα
+scratch.toolbox.changeFilter	Αλλαγή φίλτρου εργαλειοθήκης
+scratch.toolbox.control	Έλεγχος
+scratch.toolbox.device	Συσκευή
+scratch.toolbox.dropdown_title	Εμφάνιση μπλοκ από
+scratch.toolbox.events	Συμβάντα
+scratch.toolbox.lesson	Μάθημα
+scratch.toolbox.light	Φως
+scratch.toolbox.motors	Κινητήρες
+scratch.toolbox.movement	Κίνηση
+scratch.toolbox.myblocks	Τα μπλοκ μου
+scratch.toolbox.operators	Τελεστές
+scratch.toolbox.sensing	Αισθητήρες
+scratch.toolbox.showAll	Εμφάνιση όλων
+scratch.toolbox.showLess	Εμφάνιση λιγότερων
+scratch.toolbox.sound	Ήχος
+scratch.toolbox.spikeessential	SPIKE™ Essential
+scratch.toolbox.spikeprime	SPIKE™ Prime
+scratch.toolbox.variables	Μεταβλητές
+screenSizeDisclaimer.header	Το μέγεθος οθόνης δεν υποστηρίζεται
+screenSizeDisclaimer.text	Για την καλύτερη εμπειρία χρησιμοποιήστε οθόνη τουλάχιστον 1024x768 pixel.
+settings.allowAnalytics	Συμμετοχή στα στατιστικά χρήσης
+settings.contactUs	Επικοινωνία
+settings.debug.header	Ενεργοποίηση λειτουργίας εντοπισμού σφαλμάτων
+settings.general.deleteAll	Διαγραφή όλων των ενοτήτων
+settings.general.downloadAll	Λήψη όλων των ενοτήτων
+settings.general.title	Γενικά
+settings.general.toggleTextOutline	Επιπλέον περίγραμμα στο κείμενο των μπλοκ
+settings.landing.general	Γενικά
+settings.landing.help	Βοήθεια
+settings.landing.language	Γλώσσα
+settings.landing.terms	Όροι χρήσης
+settings.landing.title	Ρυθμίσεις
+settings.language.title	Γλώσσα
+settings.licenses.title	Άδειες χρήσης
+settings.menu.cookies	Cookies
+settings.menu.general	Γενικά
+settings.menu.help	Βοήθεια
+settings.menu.language	Γλώσσα
+settings.menu.legal	Νομικά
+settings.menu.licenses	Άδειες χρήσης
+settings.menu.privacy	Απόρρητο
+settings.menu.terms	Όροι χρήσης
+settings.pythonEnabled.description	Αν απενεργοποιηθεί, μπορούν να δημιουργούνται μόνο έργα με Μπλοκ λέξεων.
+settings.pythonEnabled.header	Ενεργοποίηση έργων Python
+settings.releasechannel.header	Κανάλι εκδόσεων
+settings.releasechannel.options.alpha.label	alpha
+settings.releasechannel.options.beta.label	beta
+settings.releasechannel.options.latest.label	τελευταία
+settings.showAppUpdate.description	Εμφανίζεται ειδοποίηση κάθε φορά που υπάρχει νέα ενημέρωση για λήψη.
+settings.showAppUpdate.header	Ειδοποιήσεις ενημέρωσης εφαρμογής
+settings.showIntro.description	Η εισαγωγική σελίδα εξηγεί τις βασικές έννοιες του SPIKE
+settings.showIntro.header	Εμφάνιση εισαγωγής
+settings.showUnitPlanUpdates.description	Εμφανίζεται ειδοποίηση κάθε φορά που υπάρχει νέα ενημέρωση για λήψη.
+settings.showUnitPlanUpdates.header	Ειδοποιήσεις ενημέρωσης ενοτήτων
+settings.useLiveContentInAlpha.description	Επιλέγει αν το περιεχόμενο θα έρχεται από τον live ή τον δοκιμαστικό server
+settings.useLiveContentInAlpha.header	Χρήση live περιεχομένου
+settings.viewOnline	Περισσότερες πληροφορίες online
+sound-editor.add-sound	Προσθήκη ήχου
+sound-editor.addToProject	Προσθήκη στο έργο
+sound-editor.buttons.echo	Ηχώ
+sound-editor.buttons.faster	Πιο γρήγορα
+sound-editor.buttons.louder	Πιο δυνατά
+sound-editor.buttons.redo	Επανάληψη
+sound-editor.buttons.reverse	Αντίστροφα
+sound-editor.buttons.robot	Ρομπότ
+sound-editor.buttons.slower	Πιο αργά
+sound-editor.buttons.softer	Πιο σιγά
+sound-editor.buttons.trim	Περικοπή
+sound-editor.buttons.undo	Αναίρεση
+sound-editor.cancel	Άκυρο
+sound-editor.confirm-delete-modal.delete	Διαγραφή
+sound-editor.confirm-delete-modal.dismiss	Απόρριψη
+sound-editor.confirm-delete-modal.text	Θέλετε σίγουρα να το διαγράψετε;
+sound-editor.confirm-delete-modal.title	Διαγραφή ήχου
+sound-editor.confirm-modal.dismiss	Απόρριψη
+sound-editor.confirm-modal.save	Αποθήκευση
+sound-editor.confirm-modal.text	Θέλετε να αποθηκεύσετε τις αλλαγές σας;
+sound-editor.default-name	Ηχογράφηση1
+sound-editor.delete-sound	Διαγραφή ήχου
+sound-editor.edit	ΕΠΕΞΕΡΓΑΣΙΑ
+sound-editor.error-modal.button	ΑΠΟΡΡΙΨΗ
+sound-editor.error-modal.text	Δεν ήταν δυνατή η έναρξη ηχογράφησης· ελέγξτε τη συσκευή εισόδου ήχου.
+sound-editor.error-modal.title	Σφάλμα ηχογράφησης
+sound-editor.filters	Φίλτρα
+sound-editor.newrecording	Νέα ηχογράφηση
+sound-editor.play	Αναπαραγωγή
+sound-editor.record_error	Δεν είναι δυνατή η έναρξη της ηχογράφησης.
+sound-editor.rename-module.cancel	Άκυρο
+sound-editor.rename-module.save	Αποθήκευση
+sound-editor.rename-module.title	Μετονομασία ήχου
+sound-editor.rerecord	ΝΕΑ ΗΧΟΓΡΑΦΗΣΗ
+sound-editor.save	Αποθήκευση
+sound-editor.sound-tags.all	Όλοι οι ήχοι
+sound-editor.sound-tags.ambient	Περιβάλλον
+sound-editor.sound-tags.animals	Ζώα
+sound-editor.sound-tags.effects	Εφέ
+sound-editor.sound-tags.games	Παιχνίδια
+sound-editor.sound-tags.loops	Λούπες
+sound-editor.sound-tags.music	Μουσική
+sound-editor.sound-tags.notes	Νότες
+sound-editor.sound-tags.people	Άνθρωποι
+sound-editor.sound-tags.space	Διάστημα
+sound-editor.sound-tags.sports	Αθλήματα
+sound-editor.sound-tags.wacky	Αστείοι
+sound-editor.stop	Διακοπή
+sound-editor.storage	Χώρος στο Hub: {{storage}} %
+sound-editor.tabs.editor	Επεξεργασία
+sound-editor.tabs.library	Βιβλιοθήκη
+sound-editor.tabs.record	Ηχογράφηση
+sound-editor.title	Ήχος
+splashScreen.LoadingDisclaimer	Αυτό μπορεί να πάρει μερικά λεπτά
+supermonitor.bargraph.reset	ΕΠΑΝΑΦΟΡΑ
+supermonitor.linegraph.reset	Επαναφορά
+supermonitor.linegraphimport	Εισαγωγή
+teacher-preparation.end-slide.Start.subtitle	Ξεκινήστε με το SPIKE™ Prime
+teacher-preparation.end-slide.Start.title	Έναρξη
+teacher-preparation.end-slide.help-files.subtitle	Χρειάζεστε βοήθεια;\n Δείτε τα αρχεία βοήθειας
+teacher-preparation.end-slide.help-files.title	Αρχεία βοήθειας
+teacher-preparation.end-slide.lesson-plans.subtitle	Ξεκινήστε τον σχεδιασμό με τα Σχέδια μαθημάτων
+teacher-preparation.end-slide.lesson-plans.title	Σχέδια μαθημάτων
+teacher-preparation.end-slide.support.subtitle	Χρειάζεστε υποστήριξη;\n Μεταβείτε στην Υποστήριξη
+teacher-preparation.end-slide.support.title	Υποστήριξη
+teacher-preparation.footer.slide-1	Κολλήστε τα αυτοκόλλητα στους δίσκους ταξινόμησης.
+teacher-preparation.footer.slide-2	Ανοίξτε τις σακούλες και ταξινομήστε τα τουβλάκια στις θήκες.
+teacher-preparation.footer.slide-3	Τοποθετήστε την μπαταρία στο Hub.
+teacher-preparation.footer.slide-4	Πατήστε το μεγάλο κουμπί για να ανοίξει.
+teacher-preparation.footer.slide-5	Σημειώστε σε κάθε Hub, κινητήρα, αισθητήρα και κουτί ένα όνομα ή αριθμό.
+teacher-preparation.footer.slide-6	Όλα τα Hub έχουν ένα προεγκατεστημένο πρόγραμμα, που συμβολίζεται με μια καρδιά
+teacher-preparation.footer.slide-7	Το Hub σας πρέπει να ενημερωθεί την πρώτη φορά που θα το συνδέσετε. Η ενημέρωση γίνεται μόνο με σύνδεση USB σε συσκευή Windows ή Mac.
+teacher-preparation.header.slide-1	Κολλήστε τα αυτοκόλλητα
+teacher-preparation.header.slide-2	Ταξινομήστε τα τουβλάκια
+teacher-preparation.header.slide-3	Τοποθετήστε την μπαταρία
+teacher-preparation.header.slide-4	Ανοίξτε το Hub σας
+teacher-preparation.header.slide-5	Σημαδέψτε τον εξοπλισμό σας
+teacher-preparation.header.slide-6	Παίξτε με το προεγκατεστημένο πρόγραμμα
+teacher-preparation.header.slide-7	Ενημερώστε το Hub σας
+teacher-preparation.skip-intro	ΠΑΡΑΛΕΙΨΗ
+toasts.content.download	Λήψη
+toasts.content.unit_update_available	Υπάρχει ενημέρωση για {{unitPlan}}
+toasts.download.complete_message	Η λήψη ολοκληρώθηκε
+toasts.download.failed_message	Η λήψη απέτυχε
+toasts.hub_connected.message	Το Hub συνδέθηκε επιτυχώς
+toasts.hub_disconnected.connect	Σύνδεση
+toasts.hub_disconnected.dismiss	Απόρριψη
+toasts.hub_disconnected.message	Το Hub αποσυνδέθηκε
+toasts.project_moved	Το αρχείο του έργου μετακινήθηκε επιτυχώς
+toasts.upload_failed.dismiss	Απόρριψη
+toasts.upload_failed.message	Κάτι πήγε στραβά
+toasts.upload_failed.nospace_message	Δεν υπάρχει ελεύθερος χώρος στο Hub
+tooltip.saveProject	Αποθήκευση έργου
+tooltips.back_to_units	Πίσω στις ενότητες
+tooltips.battery_level	Τρέχουσα στάθμη μπαταρίας
+tooltips.close	Κλείσιμο
+tooltips.close_lobby	Κλείσιμο αρχικής
+tooltips.close_project	Κλείσιμο έργου
+tooltips.disconnect_hub	Αποσύνδεση του Hub
+tooltips.download_to_hub	Αποστολή στο Hub
+tooltips.edit_project	Επεξεργασία έργων
+tooltips.gs_done	Τέλος
+tooltips.hub_version	Τρέχουσα έκδοση στο Hub
+tooltips.name	Όνομα
+tooltips.new_project	Δημιουργία νέου έργου
+tooltips.next_step	Επόμενο βήμα
+tooltips.next_storage_position	Επόμενη θέση αποθήκευσης
+tooltips.open_home	Άνοιγμα αρχικής
+tooltips.open_hub_connection	Άνοιγμα σύνδεσης Hub
+tooltips.open_project_settings	Άνοιγμα ρυθμίσεων έργου
+tooltips.pan	Επαναφορά ζουμ
+tooltips.paste	Επικόλληση
+tooltips.play	Εκτέλεση
+tooltips.previous_step	Προηγούμενο βήμα
+tooltips.previous_storage_position	Προηγούμενη θέση αποθήκευσης
+tooltips.redo	Επανάληψη
+tooltips.see_as_grid	Προβολή ως πλέγμα
+tooltips.see_as_list	Προβολή ως λίστα
+tooltips.select_storage_position	Επιλογή θέσης αποθήκευσης
+tooltips.settings	Ρυθμίσεις
+tooltips.show_block_extensions	Εμφάνιση επεκτάσεων μπλοκ
+tooltips.show_hide_card	Εμφάνιση/απόκρυψη κάρτας
+tooltips.show_hide_monitor	Εμφάνιση/απόκρυψη οθόνης παρακολούθησης
+tooltips.show_more	Εμφάνιση περισσότερων
+tooltips.start_lesson	Έναρξη μαθήματος
+tooltips.stop	Διακοπή
+tooltips.undo	Αναίρεση
+tooltips.zoom_in	Μεγέθυνση
+tooltips.zoom_out	Σμίκρυνση
+tooltips.zoom_to_fit	Προσαρμογή στην οθόνη
+troubleshooting.anotherUSB	Αν γίνεται, δοκιμάστε άλλο καλώδιο USB ή άλλη θύρα USB
+troubleshooting.connectUSB	Σύνδεση με το καλώδιο USB
+troubleshooting.spike2.downgrade	Υποβάθμιση Hub
+troubleshooting.spike2.getSpike3	Αποκτήστε το SPIKE App 3
+troubleshooting.spike2.greenHub	Είναι πράσινο το κουμπί λειτουργίας σας;
+troubleshooting.spike2.updatedToSpike3	Τότε το Hub OS σας είναι ενημερωμένο για το SPIKE App 3
+troubleshooting.spikeUSB	Βεβαιωθείτε ότι χρησιμοποιείτε το λευκό καλώδιο USB του σετ SPIKE
+troubleshooting.stillTrouble	Εξακολουθεί να μη λειτουργεί;
+troubleshooting.turnOn	Βεβαιωθείτε ότι το Hub είναι ανοιχτό
+troubleshooting.updateWithUSB	Πρέπει να ενημερώσετε το Hub OS με το καλώδιο USB
+unitplans.activities	Μαθήματα
+unitplans.cancel	Ακύρωση λήψης
+unitplans.download	Λήψη
+unitplans.forEducators	Για εκπαιδευτικούς
+unitplans.grade	Τάξη {{grade}}
+unitplans.lessonplanlink	Σχέδιο μαθήματος
+unitplans.level.Advanced	Προχωρημένο
+unitplans.level.Beginner	Αρχάριο
+unitplans.level.Intermediate	Μέτριο
+unitplans.minutes	{{duration}} λεπτά
+unitplans.more	Περισσότερα
+unitplans.redownload	Νέα λήψη
+unitplans.required	Απαιτείται
+unitplans.restore	Επαναφορά περιεχομένου
+unitplans.start	Έναρξη
+unitplans.subtitleLabel	Υπότιτλος
+unitplans.teacherSupport	ΣΧΕΔΙΑ ΜΑΘΗΜΑΤΩΝ ΚΑΙ ΥΠΟΣΤΗΡΙΞΗ ΕΚΠΑΙΔΕΥΤΙΚΩΝ
+unitplans.title	Ενότητες
+unitplans.updateAvailable	ΥΠΑΡΧΕΙ ΕΝΗΜΕΡΩΣΗ
+unitplans.viewLessonplan	Προβολή σχεδίου μαθήματος
+unitplans.viewOnline	Περισσότερες πληροφορίες online
+versionGuardWarning.title	Περιμένετε...
+versionGuardWarning.updateButton	Ενημέρωση
+webApp.spike3-2.disclaimer.ctaLegacy	Άνοιγμα SPIKE Legacy App
+webApp.spike3-2.disclaimer.ctaSpike3	Χρήση SPIKE App 3
+webApp.spike3-2.disclaimer.header	Καλώς ήρθατε στο SPIKE App 3!
+webApp.spike3-2.disclaimer.text1	Το SPIKE App 3 φέρνει μεγάλες βελτιώσεις στη σύνδεση Bluetooth, υποστήριξη για μεγαλύτερα προγράμματα, καλύτερη απόδοση κινητήρων και πολλά ακόμη.
+webApp.spike3-2.disclaimer.text2	Ο προγραμματισμός σε Python και το άνοιγμα υπαρχόντων προγραμμάτων δεν είναι ακόμη δυνατά. Για Python ή για να ανοίξετε προγράμματα από προηγούμενη έκδοση της εφαρμογής SPIKE, χρησιμοποιήστε το SPIKE Legacy App.
+webApp.spike3-2.disclaimer.text3	Είστε έτοιμοι να δοκιμάσετε το SPIKE App 3 ή θέλετε να ανοίξετε το SPIKE Legacy App;
+webApp.spike3.toLegacy.info.text	Για να ανοίξετε έργα του SPIKE App 2 ή για Python, μεταβείτε στο spikelegacy.legoeducation.com.
+whatsNew.dimissForever	Να μην εμφανιστεί ξανά
+whatsNew.getSpike3	Αποκτήστε το SPIKE App 3
+whatsNew.header.bluetooth	Βελτιωμένη σύνδεση Bluetooth
+whatsNew.header.firmwareAndMore	Νέο firmware
+whatsNew.header.python	Νέο Python API
+whatsNew.header.pythonComing	Η Python έρχεται σύντομα
+whatsNew.header.spike3-promotion	Υπάρχει νέα έκδοση της εφαρμογής SPIKE
+whatsNew.staySpike2	Χρήση SPIKE Legacy App
+whatsNew.text.bluetooth	Πιο γρήγορη σύνδεση του SPIKE Prime Hub μέσω Bluetooth
+whatsNew.text.firmwareAndMore	Για να ξεκινήσετε, ενημερώστε το Hub OS. Προτείνεται οι εκπαιδευτικοί να ενημερώνουν όλα τα Hub με το καλώδιο USB πριν από το μάθημα.
+whatsNew.text.python	Πιο εύκολη μετάβαση από τα Μπλοκ λέξεων στην Python
+whatsNew.text.pythonComing	Ένα νέο Python API έρχεται σύντομα. Μέχρι τότε χρησιμοποιήστε το SPIKE Legacy App για Python.
+whatsNew.text.spike3-promotion	Αναβαθμίστε στο SPIKE App 3 για καλύτερη σύνδεση Bluetooth με το SPIKE Prime και πολλές άλλες βελτιώσεις.\n\nΓια να ανοίξετε υπάρχοντα προγράμματα ή για Python, συνεχίστε να χρησιμοποιείτε το SPIKE Legacy App.
+whatsNew.title	Τι νέο υπάρχει στο SPIKE App 3
+whatsNew.titleSpike3-promotion	Νέα εφαρμογή SPIKE
+whatsNew.updateHub	Ενημέρωση Hub OS
+windowSizeDisclaimer.header	Το μέγεθος παραθύρου δεν υποστηρίζεται
+windowSizeDisclaimer.text	Για την καλύτερη εμπειρία, το παράθυρο πρέπει να είναι τουλάχιστον 1024x768 pixel.

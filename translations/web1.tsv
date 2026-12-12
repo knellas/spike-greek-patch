@@ -1,0 +1,290 @@
+app_update.download_started.message	Ξεκίνησε η λήψη της ενημέρωσης της εφαρμογής
+app_update.no_internet.message	Δεν υπάρχει σύνδεση στο διαδίκτυο.
+app_update.not_enough_disk.message	Δεν υπάρχει αρκετός ελεύθερος χώρος στον δίσκο για την ενημέρωση.
+app_update.update_available.dismiss	Απόρριψη
+app_update.update_available.download	Λήψη
+app_update.update_available.message	Υπάρχει διαθέσιμη ενημέρωση της εφαρμογής
+app_update.update_downloaded.later	Εγκατάσταση αργότερα
+app_update.update_downloaded.message	Η λήψη της ενημέρωσης ολοκληρώθηκε. Επανεκκίνηση και εγκατάσταση τώρα;
+app_update.update_downloaded.restart	Επανεκκίνηση και εγκατάσταση
+app_update.update_downloaded.title	Ενημέρωση εφαρμογής
+app_update.update_not_available.message	Δεν υπάρχουν διαθέσιμες ενημερώσεις αυτή τη στιγμή.
+beta-disclaimer.atlantis.button	ΕΝΑΡΞΗ ΕΚΔΟΣΗΣ BETA
+beta-disclaimer.atlantis.header	Καλώς ήρθατε στην έκδοση Beta του SPIKE App 3
+beta-disclaimer.atlantis.text1	Σας προσκαλούμε να δοκιμάσετε την έκδοση Beta του SPIKE App 3. Σε αυτή την έκδοση θα δείτε βελτιωμένη σύνδεση Bluetooth, καλύτερη απόδοση των κινητήρων και ένα νέο Python API.
+beta-disclaimer.atlantis.text2	Η έκδοση Beta είναι ακόμη υπό ανάπτυξη, οπότε ορισμένες υπάρχουσες λειτουργίες και περιεχόμενο ίσως να μην είναι διαθέσιμα.
+beta-disclaimer.atlantis.text3	Για να ενημερώσετε το Hub OS για το SPIKE App 3 Beta χρειάζεστε καλώδιο USB.
+blendedLearning.backgrounds	Φόντα
+blendedLearning.done	Τέλος
+blendedLearning.random	Τυχαία επιλογή
+blockly.confirmDialog.cancel	Άκυρο
+blockly.confirmDialog.ok	OK
+bluetoothWarning.gecko.text	Η εφαρμογή SPIKE™ χρειάζεται πρόσβαση στο Bluetooth για να συνδεθεί με το SPIKE Hub. Για να συνεχίσετε, πληκτρολογήστε την παρακάτω σειρά ως αριθμητικά ψηφία για να επιβεβαιώσετε ότι είστε άνω των 18 ετών, ή ζητήστε βοήθεια από έναν ενήλικα αν δεν είστε:
+browserDisclaimer.header	Το πρόγραμμα περιήγησης δεν υποστηρίζεται
+browserDisclaimer.text	Χρησιμοποιήστε το Google Chrome για να ανοίξετε την \nεφαρμογή LEGO® Education SPIKE™.
+browserSupport.feature.auto-save	Αυτόματη αποθήκευση έργων
+browserSupport.feature.connect	Σύνδεση με το Hub
+browserSupport.featureIntro	Το πρόγραμμα περιήγησής σας δεν μπορεί να τρέξει την εφαρμογή SPIKE,\nγιατί δεν υποστηρίζει:
+browserSupport.recommendation	Προτείνουμε το Google Chrome σε Chromebook, Windows ή macOS.
+buildPage.noBuildingInstructions	Κατεβάστε μία από τις Ενότητες για να έχετε Οδηγίες κατασκευής
+buildinginstructions.done	Τέλος
+buildinginstructions.duration	{{duration}} λεπτά
+buildinginstructions.levels.advanced	Προχωρημένο
+buildinginstructions.levels.beginner	Αρχάριο
+buildinginstructions.levels.intermediate	Μέτριο
+buildinginstructions.notFound	Δεν βρέθηκαν οδηγίες κατασκευής
+buildinginstructions.selectortitle	Επιλέξτε οδηγίες κατασκευής
+buildinginstructions.steps	{{steps}} βήματα
+buildinginstructions.title	Οδηγίες κατασκευής
+button.goToSettings	Μετάβαση στις Ρυθμίσεις
+closingWebAppDisclaimer.header	Μην ξεχάσετε να αποθηκεύσετε τη δουλειά σας!
+closingWebAppDisclaimer.text	Κατεβάστε τα έργα σας πριν φύγετε για να μη χαθεί η δουλειά σας.
+colors.azure	γαλάζιο
+colors.black	μαύρο
+colors.blue	μπλε
+colors.cyan	κυανό
+colors.green	πράσινο
+colors.lightGreen	ανοιχτό πράσινο
+colors.none	χωρίς χρώμα
+colors.orange	πορτοκαλί
+colors.pink	ροζ
+colors.purple	μωβ
+colors.random	τυχαίο χρώμα
+colors.red	κόκκινο
+colors.violet	βιολετί
+colors.white	λευκό
+colors.yellow	κίτρινο
+confirmDialog.closeProjectWithoutSave	Αυτό το έργο δεν έχει αποθηκευτεί. Θέλετε σίγουρα να το κλείσετε;
+connecting.back_to_project	πίσω στο έργο
+connecting.bluetooth	Bluetooth
+connecting.bluetooth_BLE	Ανοίξτε το Hub για να ενεργοποιηθεί το Bluetooth
+connecting.bluetooth_BLE_identify	Αναγνωρίστε το Hub σας
+connecting.bluetooth_choose	Επιλέξτε το Hub σας
+connecting.bluetooth_connect	Σύνδεση
+connecting.bluetooth_connected_to	Συνδέθηκε με {{hubName}}
+connecting.bluetooth_searching	Αναζήτηση για κοντινά Hub…
+connecting.bluetooth_step1	1. Ανοίξτε το Hub.
+connecting.bluetooth_step2	2. Ενεργοποιήστε το Bluetooth.
+connecting.bluetooth_step3	3. Συνδεθείτε.
+connecting.cable_connect	Συνδέστε το Hub με τη συσκευή μέσω του καλωδίου USB
+connecting.cable_step1	1. Βάλτε το καλώδιο στο Hub.
+connecting.cable_step2	2. Βάλτε το καλώδιο στη συσκευή.
+connecting.change_hub_type	ΑΛΛΑΓΗ
+connecting.connect	Σύνδεση
+connecting.connect_via_bluetooth	Σύνδεση μέσω Bluetooth
+connecting.connect_via_cable	Σύνδεση με καλώδιο
+connecting.connected_label	Είστε συνδεδεμένοι με:
+connecting.connection_flow	Βήματα σύνδεσης
+connecting.disconnect	Αποσύνδεση
+connecting.education_name	LEGO Education
+connecting.find_hub	Ας βρούμε το Hub σας
+connecting.hub_name	SPIKE Essential
+connecting.rename_done	Τέλος
+connecting.rename_enter_name	Γράψτε όνομα εδώ
+connecting.rename_your_hub	Δώστε στο Hub σας ένα μοναδικό όνομα.
+connecting.select_hub	Επιλέξτε το Hub σας
+connecting.title	Σύνδεση Hub
+connecting.usb	USB
+connecting.usb_connect	Συνδέστε το Hub σας με καλώδιο
+connection.bluetooth.guide1	Πατήστε παρατεταμένα για να ανοίξει το Hub σας
+connection.bluetooth.guide2	Ενεργοποιήστε το Bluetooth
+connection.cantConnect	Δεν μπορείτε να συνδεθείτε;
+connection.iPad.fallback	Πρόβλημα με τη σύνδεση μέσω Bluetooth; Συνδέστε το Hub σε υπολογιστή με το καλώδιο USB και δοκιμάστε ξανά.
+connection.open	Άνοιγμα
+connection.showMe	Δείξε μου πώς
+connection.usb.essential.guide2	Πατήστε το κουμπί για να ανοίξει το Hub σας
+connection.usb.guide1	Συνδέστε το Hub με τη συσκευή μέσω του καλωδίου USB
+connection.webGuide1	Ανοίξτε το παράθυρο σύνδεσης και βρείτε το Hub σας
+connection.webGuide2	Βρείτε το Hub σας στο παράθυρο σύνδεσης
+connection.webGuide3	Κάντε κλικ στο όνομα του Hub και μετά στο «Σύζευξη»
+content.activity	Μάθημα
+content.aria_full_screen	Προβολή σε πλήρη οθόνη
+content.aria_next_step	Επόμενο βήμα
+content.aria_prev_step	Προηγούμενο βήμα
+content.build_link	Κατασκευή
+content.building_instructions.title	Οδηγίες κατασκευής
+content.hint_link	Βοήθεια
+content.knowledge_base	Βάση γνώσεων
+content.monitors	Μεταβλητές
+coppaWarning.allowButton	Εκπαιδευτικός
+coppaWarning.denyButton	Μαθητής
+coppaWarning.gecko.allowButton	Ναι
+coppaWarning.gecko.answer	Απάντηση
+coppaWarning.gecko.button	Είμαι άνω των 18
+coppaWarning.gecko.denyButton	Όχι
+coppaWarning.gecko.text	Αυτό είναι για ενήλικες. Πρόκειται να βγείτε από την εφαρμογή.\n\nΓια να συνεχίσετε, πληκτρολογήστε την παρακάτω σειρά ως αριθμητικά ψηφία και επιβεβαιώστε ότι είστε άνω των 18 ετών:
+coppaWarning.gecko.title	Περιμένετε...
+coppaWarning.text	Πριν συνεχίσετε, χρειάζεται να μάθουμε αν είστε εκπαιδευτικός ή μαθητής
+coppaWarning.title	Περιμένετε...
+dataProcessPolicy.more_information	Περισσότερες πληροφορίες
+dataProcessPolicy.text	Επεξεργαζόμαστε μη αναγνωρίσιμες πληροφορίες ώστε η εφαρμογή να λειτουργεί σωστά.
+dfu.modal.cancel	Άκυρο
+dfu.modal.start	Έναρξη
+dfu.modal.text	Επαναφέρετε το Hub σας σε λειτουργία
+dfu.modal.title	Αποκατάσταση
+dialogs.dataExceeded.clearGraph	Καθαρισμός γραφήματος γραμμών
+dialogs.dataExceeded.close	Κλείσιμο
+dialogs.dataExceeded.importText	Τα καταγεγραμμένα δεδομένα σας ξεπερνούν το μέγιστο επιτρεπόμενο μέγεθος. Εισήχθησαν από το Hub μόνο οι πρώτες εγγραφές.
+dialogs.dataExceeded.text	Τα δεδομένα του γραφήματος γραμμών ξεπέρασαν το μέγιστο επιτρεπόμενο μέγεθος. Καθαρίστε το γράφημα για να προσθέσετε κι άλλα δεδομένα.
+dialogs.dataExceeded.title	Προσοχή!
+errorHandling.missingSteps.description	Αυτή η δραστηριότητα δεν έχει βήματα
+errorHandling.missingSteps.title	Λείπουν βήματα
+errorHandling.missingUnit	Δεν βρέθηκε η ενότητα περιεχομένου
+errorHandling.wereSorry	Λυπούμαστε
+errors.dismiss	Απόρριψη
+errors.program_execution_error	Δεν ήταν δυνατή η εκτέλεση του προγράμματος
+errors.program_memory_error	Δεν υπάρχει αρκετή μνήμη· ίσως μπορείτε να το τρέξετε σε Ζωντανή εκτέλεση.
+errors.title	Παρουσιάστηκε σφάλμα
+extensions.add	Προσθήκη
+extensions.added	Προστέθηκε
+extensions.descriptions.bargraphmonitor	Με αυτή την επέκταση εμφανίζετε ραβδογράμματα
+extensions.descriptions.breakout	Ανοίξτε τον Αισθητήρα υπερήχων για πρόσβαση στις ακίδες του και συνδέστε κινητήρες και αισθητήρες που δεν είναι LEGO.
+extensions.descriptions.device	Παίξτε ήχους από τα ηχεία του υπολογιστή σας ή ελέγξτε το μοντέλο σας με το πληκτρολόγιο ή το μικρόφωνο.
+extensions.descriptions.displaymonitor	Με αυτή την επέκταση εμφανίζετε εικόνες ή κείμενο
+extensions.descriptions.flippermoremotor	Κρατήστε τους κινητήρες στη θέση τους ή τρέξτε τους με μη ρυθμιζόμενη ισχύ.
+extensions.descriptions.flippermoremove	Ορίστε ξεχωριστή ταχύτητα για κάθε κινητήρα μιας Βάσης οδήγησης ή κρατήστε τη στη θέση της.
+extensions.descriptions.flippermoresensors	Αυτή η επέκταση δίνει επιπλέον δεδομένα αισθητήρων, όπως επιτάχυνση και ακατέργαστες τιμές χρώματος.
+extensions.descriptions.flippermusic	Παίξτε μουσικά όργανα και τύμπανα. \n Η μουσική θα ακούγεται από τον υπολογιστή ή το tablet σας.
+extensions.descriptions.horizontalbargraphmonitor	Καταγράψτε και απεικονίστε δεδομένα σε ραβδόγραμμα
+extensions.descriptions.horizontaldisplaymonitor	Με αυτή την επέκταση εμφανίζετε εικόνες ή κείμενο
+extensions.descriptions.horizontalmove	Ορίστε ξεχωριστή ταχύτητα για κάθε κινητήρα μιας Βάσης οδήγησης ή κρατήστε τη στη θέση της.
+extensions.descriptions.linegraphmonitor	Με αυτή την επέκταση εμφανίζετε και πειραματίζεστε με γραφήματα γραμμών.
+extensions.descriptions.weather	Δείτε την πρόγνωση του καιρού για αυτή την εβδομάδα. Ο υπολογιστής σας πρέπει να είναι συνδεδεμένος στο διαδίκτυο. Πρόγνωση καιρού από το Yr, από το Νορβηγικό Μετεωρολογικό Ινστιτούτο και το NRK.
+extensions.header	Επεκτάσεις
+extensions.import	Εισαγωγή
+extensions.internet_required	Απαιτείται διαδίκτυο
+extensions.learn_more	Μάθετε περισσότερα
+extensions.reset	Επαναφορά
+extensions.scratchmusic.title	Μουσική
+extensions.sets.coreset	Βασικό σετ
+extensions.sets.expansionset	Σετ επέκτασης
+feedback.button	Αποστολή σχολίων
+feedback.description	Ανοίξτε ένα παράθυρο σχολίων για να αναφέρετε ένα πρόβλημα της εφαρμογής.
+feedback.header	Σχόλια
+field-types.port-selector.all	Όλες
+field-types.port-selector.multiple	Πολλές
+firmware.modal.unknownFirmwareDialog.dismiss	ΑΠΟΡΡΙΨΗ
+firmware.modal.unknownFirmwareDialog.text	Το Hub OS πρέπει να ενημερωθεί.
+firmware.modal.unknownFirmwareDialog.title	Ενημέρωση Hub
+firmware.modal.unknownFirmwareDialog.update	ΕΝΗΜΕΡΩΣΗ
+firmware.progress.battery-low	Η μπαταρία είναι χαμηλή· συνδέστε πρώτα το Hub στο ρεύμα
+firmware.progress.bt-done.dialog.header	Κάντε επανεκκίνηση για να ολοκληρωθεί η ενημέρωση
+firmware.progress.bt-done.dialog.text	Πατήστε παρατεταμένα το κεντρικό κουμπί για περίπου 20 δευτερόλεπτα, μέχρι να ανοίξει το Hub.
+firmware.progress.bt-done.toast.done	Τέλος
+firmware.progress.bt-done.toast.reconnect	Επανασύνδεση
+firmware.progress.bt-done.toast.text	Η ενημέρωση του Hub OS ολοκληρώθηκε. Συνδέστε ξανά το Hub σας τώρα.
+firmware.progress.done	Τέλος
+firmware.progress.failure	Παρουσιάστηκε σφάλμα κατά την ενημέρωση του Hub OS
+firmware.progress.failure-USB	Αν το πρόβλημα συνεχίζεται, συνδέστε το Hub σε υπολογιστή με το καλώδιο USB. Επισκεφθείτε το spike.legoeducation.com για να ενημερώσετε το Hub σας.
+firmware.progress.failure-reconnect	Παρουσιάστηκε σφάλμα κατά την ενημέρωση του Hub OS. Συνδέστε ξανά το Hub και δοκιμάστε πάλι.
+firmware.progress.header	Ενημέρωση Hub OS
+firmware.progress.success	Το Hub OS ενημερώθηκε
+firmware.progress.success-reconnect	Το Hub OS ενημερώθηκε. Κρατήστε πατημένο το κουμπί λειτουργίας για 4 δευτερόλεπτα και συνδέστε ξανά το Hub σας.
+firmware.progress.success-restart	Επανεκκινήστε το Hub σας
+firmware.progress.success-turnOff	Πατήστε παρατεταμένα για να σβήσει το Hub σας
+firmware.toasts.dismiss	Απόρριψη
+firmware.toasts.update	Ενημέρωση
+firmware.toasts.updateAvailable	Υπάρχει διαθέσιμη ενημέρωση του Hub OS
+firmware.usbupdate.header	Ενημέρωση Hub
+firmware.usbupdate.text	Το Hub OS πρέπει να ενημερωθεί. Η ενημέρωση γίνεται μόνο με σύνδεση USB σε συσκευή Windows ή Mac.
+firmwareUpdate.connectWithUSB	Σύνδεση με καλώδιο
+firmwareUpdate.downgrade	Υποβάθμιση
+firmwareUpdate.downgradeHubOS	Υποβάθμιση Hub OS
+firmwareUpdate.downgradeNotification	Το Hub σας έχει ενημερωθεί σε νεότερη έκδοση από αυτήν της εφαρμογής.
+firmwareUpdate.mindstormsHub	Αυτό το Hub δεν μπορεί να χρησιμοποιηθεί με την εφαρμογή SPIKE.
+firmwareUpdate.noUSB.body	Η ενημέρωση χρειάζεται σύνδεση USB. Συνδέστε το Hub με τη συσκευή μέσω του καλωδίου USB και μεταβείτε στο:
+firmwareUpdate.noUSB.linkText	www.LEGOEducation.com/HubOS
+firmwareUpdate.noUSB.text	Αν δυσκολεύεστε να συνδέσετε το Hub μέσω Bluetooth, συνδέστε το με το καλώδιο USB σε συσκευή με θύρα USB και μεταβείτε στο: 
+firmwareUpdate.noUSB.title	Το Hub σας πρέπει να ενημερωθεί
+firmwareUpdate.notification	Ενημέρωση Hub OS
+firmwareUpdate.promptForUSB	Χρησιμοποιήστε το καλώδιο USB για πιο γρήγορη ενημέρωση του Hub OS
+firmwareUpdate.updateHubOS	Ενημέρωση Hub OS
+general.accessibility	Προσβασιμότητα
+general.back	Πίσω
+general.beta	Beta
+general.cancel	Άκυρο
+general.check	Έλεγχος
+general.colors.blue	Μπλε
+general.colors.green	Πράσινο
+general.colors.red	Κόκκινο
+general.colors.white	Λευκό
+general.comingSoon	Έρχεται σύντομα
+general.done	Τέλος
+general.learnMore	Μάθετε περισσότερα
+general.leave	Έξοδος
+general.next	Επόμενο
+general.numbersInText.eight	Οκτώ
+general.numbersInText.five	Πέντε
+general.numbersInText.four	Τέσσερα
+general.numbersInText.nine	Εννέα
+general.numbersInText.one	Ένα
+general.numbersInText.seven	Επτά
+general.numbersInText.six	Έξι
+general.numbersInText.three	Τρία
+general.numbersInText.two	Δύο
+general.numbersInText.zero	Μηδέν
+general.off	Ανενεργό
+general.ok	OK
+general.open	Άνοιγμα
+general.openProject	Άνοιγμα έργου
+general.select	Επιλογή
+general.version	Έκδοση
+general.whoops	Ωχ!
+gettingstarted.allDone.descriptionEssential	Ολοκληρώσατε όλα τα εισαγωγικά μαθήματα και είστε έτοιμοι να εξερευνήσετε το SPIKE Essential
+gettingstarted.allDone.descriptionPrime	Ολοκληρώσατε όλα τα εισαγωγικά μαθήματα και είστε έτοιμοι να εξερευνήσετε το SPIKE Prime
+gettingstarted.allDone.goToHome	Στην αρχική
+gettingstarted.allDone.goToOnlineLessons.subtitle	Στα διαδικτυακά σχέδια μαθημάτων
+gettingstarted.allDone.goToOnlineLessons.title	Είμαι εκπαιδευτικός
+gettingstarted.allDone.goToUnits.subtitle	Στις Ενότητες
+gettingstarted.allDone.goToUnits.title	Είμαι μαθητής
+gettingstarted.allDone.imageAltEssential	Τέσσερις χαρούμενες μινιφιγούρες LEGO που χαιρετούν
+gettingstarted.allDone.imageAltPrime	Δύο χαμογελαστές μινιφιγούρες LEGO, η μία χαιρετά
+gettingstarted.allDone.subtitleEssential	Εξερευνήστε το SPIKE Essential
+gettingstarted.allDone.subtitlePrime	Εξερευνήστε το SPIKE Prime
+gettingstarted.allDone.title	Τα καταφέρατε!
+gettingstarted.continueTitle	Ας συνεχίσουμε!
+hardware.header.battery_level	{{charge}} %
+hardware.header.brick_os	Hub OS: {{version}}
+hardware.header.disconnect	Αποσύνδεση
+hardware.header.disconnect_guide.headline	Αποσυνδέστε το Hub
+hardware.header.disconnect_guide.text	Ρυθμίσεις της συσκευής σας > Bluetooth > πατήστε το εικονίδιο πληροφοριών δίπλα στο Hub > πατήστε «Αποσύνδεση»
+hardware.header.menu.delete_all	Διαγραφή όλων των προγραμμάτων
+hardware.header.menu.reset_settings	Επαναφορά ρυθμίσεων
+hardware.header.rename	Μετονομασία
+hardware.header.update	Ενημέρωση
+hardware.hub.battery	Μπαταρία
+hardware.hub.disconnectbutton	Αποσύνδεση
+hardware.hub.hubnameheader	Όνομα του Hub
+hardware.hub.hubversion	Hub OS: {{version}}
+hardware.hub.manageprogramsbutton	Διαχείριση προγραμμάτων στο Hub
+hardware.hub.memory	Μνήμη
+hardware.hub.notconnected	Δεν υπάρχει συνδεδεμένο Hub
+hardware.manageData.actions.deleteAll	Διαγραφή όλων
+hardware.manageData.actions.deselectAll	Αποεπιλογή όλων
+hardware.manageData.actions.export	Εξαγωγή
+hardware.manageData.actions.selectAll	Επιλογή όλων
+hardware.manageData.created	Δημιουργία
+hardware.manageData.delete	Διαγραφή
+hardware.manageData.deleteModal.cancel	Όχι, να μη διαγραφεί
+hardware.manageData.deleteModal.delete	Ναι, διαγραφή
+hardware.manageData.deleteModal.text	Η διαγραφή του {{dataName}} θα το αφαιρέσει από το Hub.
+hardware.manageData.modified	Τροποποίηση
+hardware.manageData.name	Όνομα
+hardware.manageData.noData	Δεν υπάρχουν δεδομένα
+hardware.manageData.size	Μέγεθος
+hardware.manageData.sizeWithUnitBytes	{{size}} B
+hardware.manageData.sizeWithUnitKiloBytes	{{size}} KB
+hardware.manageData.type	Τύπος
+hardware.managePrograms.created	Δημιουργία
+hardware.managePrograms.delete	Διαγραφή
+hardware.managePrograms.deleteModal.cancel	Όχι, να μη διαγραφεί
+hardware.managePrograms.deleteModal.delete	Ναι, διαγραφή
+hardware.managePrograms.deleteModal.text	Η διαγραφή του «{{programName}}» θα το αφαιρέσει από το Hub.
+hardware.managePrograms.led	LED
+hardware.managePrograms.modified	Τροποποίηση
+hardware.managePrograms.name	Όνομα
+hardware.managePrograms.size	Μέγεθος
+hardware.managePrograms.sizeWithUnitBytes	{{size}} B
+hardware.managePrograms.sizeWithUnitKiloBytes	{{size}} kB
+hardware.modal.title	Μετονομασία Hub
+hardware.position.acceleration	Επιτάχυνση
