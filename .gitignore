@@ -1,0 +1,6 @@
+dist/
+*.dll
+*.orig
+*.tmp
+*.pdb
+__pycache__/
